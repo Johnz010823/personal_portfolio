@@ -1,0 +1,445 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Paolo A. Silvano - Junior Django Developer</title>
+    <meta name="description" content="Portfolio of John Paolo A. Silvano, a Junior Python/Django Developer specializing in efficient, scalable web applications.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">Johnz<span class="brand-dot">.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">John Paolo<br><span class="hero-name-highlight">Silvano</span></h1>
+                <p class="hero-title">Junior Python/Django Developer</p>
+                <p class="hero-description">Transforming ideas into functional, scalable web solutions with precision and creativity.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="hero-social">
+                    <a href="mailto:johnpaolosilvano24@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://github.com/Johnz010823" target="_blank" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/john-paolo-silvano" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-photo-container">
+                    <img src="{% static 'images/profile-photo.png' %}" alt="John Paolo Silvano" class="profile-photo">
+                    <div class="profile-photo-border"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">A passionate Junior Python/Django Developer with a strong foundation in creating efficient, scalable, and user-friendly web applications.</p>
+                    <p>I specialize in turning ideas into functional solutions using Python, Django, HTML/CSS, and JavaScript. My approach combines technical expertise with creative problem-solving to deliver meaningful results.</p>
+                    <p>With experience in both academic and freelance projects, I've developed a keen eye for detail and a commitment to writing clean, maintainable code. I'm constantly learning and evolving, staying current with industry best practices and emerging technologies.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">Error Reduction</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Commitment</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Skills & Expertise</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML/CSS</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Frameworks & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Django</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Bootstrap</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">GitHub</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Database Knowledge</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQLite</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MySQL (Basic)</span>
+                                <span class="skill-percent">60%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Other Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Debugging</span>
+                        <span class="skill-tag">UI/UX Basics</span>
+                        <span class="skill-tag">Version Control (Git)</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Clean Code</span>
+                        <span class="skill-tag">Agile Methods</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/Johnz010823" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Library System Console App</h3>
+                        <p class="project-description">Built an automated library management system that reduced logging errors from 20% to less than 5%. Features include book cataloging, borrower management, and automated notifications.</p>
+                        <div class="project-impact">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Impact: 75% reduction in logging errors</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Console UI</span>
+                            <span class="tech-tag">Data Management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placeholder for future projects -->
+                <div class="project-card project-placeholder">
+                    <div class="project-content">
+                        <div class="placeholder-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="project-title">More Projects Coming Soon</h3>
+                        <p class="project-description">Currently working on exciting new Django web applications and Python projects. Check back soon or visit my GitHub for updates!</p>
+                        <a href="https://github.com/Johnz010823" target="_blank" class="btn btn-outline">
+                            <i class="fab fa-github"></i> View GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Experience & Education</h2>
+            </div>
+            <div class="experience-content">
+                <div class="experience-column">
+                    <h3 class="column-title">Professional Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Academic Projects</h4>
+                                <p class="timeline-period">Django Applications & Python Apps</p>
+                                <p>Developed multiple web applications using Django framework, implementing RESTful APIs, database models, and front-end interfaces.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Freelance Development</h4>
+                                <p class="timeline-period">Client Communication & Web Tasks</p>
+                                <p>Collaborated with clients to deliver custom web solutions, managing requirements and implementing responsive designs.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Hands-on Coding</h4>
+                                <p class="timeline-period">Python & GitHub Projects</p>
+                                <p>Actively contributing to open-source projects and maintaining personal repositories with clean, documented code.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-column">
+                    <h3 class="column-title">Certifications & Training</h3>
+                    <div class="certifications">
+                        <div class="cert-item featured-cert">
+                            <div class="cert-image-container">
+                                <img src="{% static 'images/python-certificate.png' %}" alt="Python Skill Up Certificate from GeeksforGeeks" class="cert-image">
+                                <div class="cert-badge">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                            </div>
+                            <div class="cert-content">
+                                <h4>Python Skill Up</h4>
+                                <p class="cert-issuer"><i class="fas fa-building"></i> GeeksforGeeks</p>
+                                <p class="cert-description">Comprehensive Python programming training covering fundamentals, data structures, and practical applications.</p>
+                                <div class="cert-meta">
+                                    <span class="cert-tag"><i class="fas fa-check-circle"></i> Completed</span>
+                                    <span class="cert-tag"><i class="fas fa-certificate"></i> Verified</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <div class="cert-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="cert-content">
+                                <h4>Django Basics & Web Development</h4>
+                                <p>Tutorial Series - Full-stack web development with Django</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Let's Work Together</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-intro">Have a project in mind or want to collaborate? I'd love to hear from you! Feel free to reach out through any of these channels.</p>
+                    
+                    <div class="contact-methods">
+                        <a href="mailto:johnpaolosilvano24@gmail.com" class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Email</h4>
+                                <p>johnpaolosilvano24@gmail.com</p>
+                            </div>
+                        </a>
+                        
+                        <a href="https://github.com/Johnz010823" target="_blank" class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>GitHub</h4>
+                                <p>github.com/Johnz010823</p>
+                            </div>
+                        </a>
+                        
+                        <a href="https://linkedin.com/in/john-paolo-silvano" target="_blank" class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/john-paolo-silvano</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form method="post" action="{% url 'contact_submit' %}" class="contact-form" id="contactForm">
+                        {% csrf_token %}
+                        
+                        {% if messages %}
+                        <div class="form-messages">
+                            {% for message in messages %}
+                            <div class="alert alert-{{ message.tags }}">
+                                {{ message }}
+                            </div>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+
+                        <div class="form-group">
+                            <label for="id_name">Your Name</label>
+                            {{ contact_form.name }}
+                        </div>
+
+                        <div class="form-group">
+                            <label for="id_email">Email Address</label>
+                            {{ contact_form.email }}
+                        </div>
+
+                        <div class="form-group">
+                            <label for="id_subject">Subject</label>
+                            {{ contact_form.subject }}
+                        </div>
+
+                        <div class="form-group">
+                            <label for="id_message">Message</label>
+                            {{ contact_form.message }}
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 John Paolo A. Silvano. All rights reserved.</p>
+                <p class="footer-tagline">Built with Django & Passion</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>
