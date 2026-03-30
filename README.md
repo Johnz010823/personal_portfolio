@@ -64,6 +64,7 @@ django-portfolio/
 Local Setup
 Clone the repository
 git clone https://github.com/Johnz010823/personal_portfolio.git
+SET UP INSTRUCTIONS
 cd django-portfolio
 Create a virtual environment
 python -m venv venv
@@ -76,7 +77,7 @@ Run the development server
 python manage.py runserver
 
 Access the site at:
-http://127.0.0.1:8000/
+http://127.0.0.1:8000/#This is the local host
 
 Key Sections
 Projects
